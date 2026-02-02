@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Servicio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-home" onload="checkAuth(); loadService()">
+
+<div class="overlay">
+
+<header>
+  <h1 id="serviceTitle"></h1>
+  <div>
+    <a href="cart.html" class="btn">🛒 Carrito</a>
+    <button onclick="logout()">Salir</button>
+  </div>
+</header>
+
+<main class="container">
+  <ul class="price-list" id="serviceList"></ul>
+  <a href="home.html" class="link">← Volver</a>
+</main>
+
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

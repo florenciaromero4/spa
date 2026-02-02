@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfil - Centro de Estética</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-profile" onload="checkAuth(); loadProfile()">
+
+  <div class="overlay">
+
+    <header>
+      <h1>Mi Perfil</h1>
+      <button onclick="logout()">Cerrar sesión</button>
+    </header>
+
+    <main class="container">
+      <div class="profile-card">
+        <p><strong>Nombre:</strong> <span id="profileName"></span></p>
+        <p><strong>Email:</strong> <span id="profileEmail"></span></p>
+        <p><strong>Plan:</strong> Cliente estándar</p>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

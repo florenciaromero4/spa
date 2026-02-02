@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inicio - Centro de Estética</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-home" onload="checkAuth()">
+
+  <div class="overlay">
+
+    <header>
+      <h1>Centro de Estética</h1>
+      <button onclick="logout()">Cerrar sesión</button>
+    </header>
+
+    <main class="container">
+      <h2>Servicios disponibles</h2>
+
+      <div class="grid">
+        <div class="service-card" onclick="openService('Masajes')">
+          <h3>Masajes</h3>
+          <p>Relajación y bienestar</p>
+        </div>
+
+        <div class="service-card" onclick="openService('Tratamientos faciales')">
+          <h3>Tratamientos faciales</h3>
+          <p>Cuidado de la piel</p>
+        </div>
+
+        <div class="service-card" onclick="openService('Depilación')">
+          <h3>Depilación</h3>
+          <p>Servicios corporales</p>
+        </div>
+
+        <div class="service-card" onclick="openService('Manicuría')">
+          <h3>Manicuría</h3>
+          <p>Cuidado de manos</p>
+        </div>
+      </div>
+
+      <a href="profile.html" class="link">Ver mi perfil</a>
+    </main>
+
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

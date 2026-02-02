@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrito</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-home" onload="checkAuth(); loadCart()">
+
+<div class="overlay">
+
+<header>
+  <h1>Mi Carrito</h1>
+  <button onclick="logout()">Salir</button>
+</header>
+
+<main class="container">
+
+  <ul class="price-list" id="cartList"></ul>
+
+  <div class="total-box">
+    <h3>Total: <span id="cartTotal">$0</span></h3>
+  </div>
+
+  <button onclick="clearCart()">Vaciar carrito</button>
+  <a href="home.html" class="link">← Seguir eligiendo</a>
+
+</main>
+
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>
